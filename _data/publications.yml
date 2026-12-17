@@ -51,7 +51,7 @@ main:
     image: ./assets/img/BST.jpg
 
   - title: "AEGIS: Adversarial Target-Guided Retention-Data-Free Robust Concept Erasure from Diffusion Models"
-    authors: <strong><u>Fengpeng Li*</u></strong>, Kemou Li, Qizhou Wang, Bo Han, Jiantao Zhou
+    authors: <strong><u>Fengpeng Li</u></strong>, Kemou Li, Qizhou Wang, Bo Han, Jiantao Zhou
     conference_short: ICLR-26
     conference: International Conference on Learning Representations <strong>(ICLR)</strong>, 2026
     badges: ["CCF A"]
@@ -60,7 +60,7 @@ main:
     image: ./assets/img/AEGIS.jpg
 
   - title: "Toward Robust Deep Learning via Core Feature-aware Adversarial Training"
-    authors: <strong><u>Fengpeng Li*</u></strong>*, Kemou Li*, Haiwei Wu, Jinyu Tian, Jiantao Zhou
+    authors: <strong><u>Fengpeng Li*</u></strong>, Kemou Li*, Haiwei Wu, Jinyu Tian, Jiantao Zhou
     conference_short: TIFS-25
     conference: IEEE Transactions on Information Forensics and Security <strong>(TIFS)</strong>, 2025
     badges: ["CCF A"]
@@ -69,7 +69,7 @@ main:
     image: ./assets/img/CoFAT.jpg
 
   - title: "RML++: Regroup Median Loss for Combating Label Noise"
-    authors: <strong><u>Fengpeng Li*</u></strong>, Kemou Li, Qizhou Wang, Bo Han, Jinyu Tian, Jiantao Zhou
+    authors: <strong><u>Fengpeng Li</u></strong>, Kemou Li, Qizhou Wang, Bo Han, Jinyu Tian, Jiantao Zhou
     conference_short: IJCV-25
     conference: International Journal of Computer Vision <strong>(IJCV)</strong>, 2025
     badges: ["CCF A"]
@@ -78,7 +78,7 @@ main:
     image: ./assets/img/RMLEX.jpg
   
   - title: "DAT: Improving Adversarial Robustness via Generative Amplitude Mix-up in Frequency Domain"
-    authors: <strong><u>Fengpeng Li*</u></strong>, Kemou Li, Haiwei Wu, Jinyu Tian, Jiantao Zhou
+    authors: <strong><u>Fengpeng Li</u></strong>, Kemou Li, Haiwei Wu, Jinyu Tian, Jiantao Zhou
     conference_short: NeurIPS-24
     conference: Conference on Neural Information Processing Systems <strong>(NeurIPS)</strong>, 2024
     badges: ["CCF A"]
@@ -87,7 +87,7 @@ main:
     image: ./assets/img/DAT.jpg
 
   - title: Regroup Median Loss for Combating Label Noise
-    authors: <strong><u>Fengpeng Li*</u></strong>, Kemou Li, Jinyu Tian, Jiantao Zhou
+    authors: <strong><u>Fengpeng Li</u></strong>, Kemou Li, Jinyu Tian, Jiantao Zhou
     conference_short: AAAI-24 Oral
     conference: AAAI Conference on Artificial Intelligence <strong>(AAAI)</strong>, 2024
     badges: ["CCF A"]
