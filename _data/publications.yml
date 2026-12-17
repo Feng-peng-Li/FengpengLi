@@ -1,6 +1,6 @@
 main:
   - title: "TRACE: Trajectory Return Attribution and Contrastive Erasure for Multi-Turn Safety"
-    authors: <strong><u>Fengpeng Li*</u></strong>, Kemou Li, Qizhou Wang, Haiwei Wu, Jiantao Zhou, Di Wang
+    authors: <strong><u>Fengpeng Li</u></strong>, Kemou Li, Qizhou Wang, Haiwei Wu, Jiantao Zhou, Di Wang
     conference_short: ICLR-2026
     conference: International Conference on Learning Representations <strong>(ICLR)</strong>, 2026
     badges: ["CCF A"]
@@ -42,7 +42,7 @@ main:
     notes: Poster
 
   - title: "LLM Unlearning with LLM Beliefs"
-    authors: Kemou Li, Qizhou Wang, Yue Wang, <strong><u>Fengpeng Li*</u></strong>, Jun Liu, Bo Han, Jiantao Zhou
+    authors: Kemou Li, Qizhou Wang, Yue Wang, <strong><u>Fengpeng Li</u></strong>, Jun Liu, Bo Han, Jiantao Zhou
     conference_short: ICLR-26
     conference: International Conference on Learning Representations <strong>(ICLR)</strong>, 2026
     badges: ["CCF A"]
